@@ -14,6 +14,7 @@
 | [0035-search-insert-position](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0041-first-missing-positive) |
+| [0643-maximum-average-subarray-i](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
 |  |
@@ -84,4 +85,8 @@
 | [1527-patients-with-a-condition](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1527-patients-with-a-condition) |
 | [1683-invalid-tweets](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
