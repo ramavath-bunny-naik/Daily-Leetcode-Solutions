@@ -14,7 +14,7 @@ class Solution {
         for (int i = k; i < n; i++) {
             pq.add(i);
 
-            while (!pq.isEmpty() && pq.peek() <= i - k) {
+        while (!pq.isEmpty() && pq.peek() <= i - k) {
                 pq.poll();
             }
 
