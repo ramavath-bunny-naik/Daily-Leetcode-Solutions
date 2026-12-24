@@ -33,6 +33,7 @@
 | [0027-remove-element](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0031-next-permutation) |
 | [0202-happy-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 ## String
 |  |
 | ------- |
@@ -114,8 +115,14 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
