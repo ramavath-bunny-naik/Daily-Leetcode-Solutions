@@ -114,6 +114,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0147-insertion-sort-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0147-insertion-sort-list) |
 | [0206-reverse-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 ## Recursion
@@ -125,4 +126,8 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
+## Sorting
+|  |
+| ------- |
+| [0147-insertion-sort-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0147-insertion-sort-list) |
 <!---LeetCode Topics End-->
