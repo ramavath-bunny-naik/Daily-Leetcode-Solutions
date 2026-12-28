@@ -25,6 +25,7 @@
 | [0001-two-sum](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0041-first-missing-positive) |
+| [0141-linked-list-cycle](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0202-happy-number) |
 ## Two Pointers
 |  |
@@ -32,6 +33,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0031-next-permutation) |
+| [0141-linked-list-cycle](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0344-reverse-string) |
@@ -78,6 +80,7 @@
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0202-happy-number) |
 ## Database
 |  |
@@ -116,6 +119,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0147-insertion-sort-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0147-insertion-sort-list) |
 | [0206-reverse-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
