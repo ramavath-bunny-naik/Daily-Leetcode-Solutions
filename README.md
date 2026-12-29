@@ -14,6 +14,7 @@
 | [0035-search-insert-position](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0239-sliding-window-maximum](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0643-maximum-average-subarray-i) |
@@ -57,6 +58,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -69,6 +71,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0048-rotate-image) |
 ## Simulation
 |  |
 | ------- |
