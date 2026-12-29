@@ -18,6 +18,7 @@
 | [0239-sliding-window-maximum](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0832-flipping-an-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 ## Hash Table
@@ -38,6 +39,7 @@
 | [0202-happy-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0344-reverse-string) |
+| [0832-flipping-an-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 ## String
 |  |
 | ------- |
@@ -67,15 +69,18 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0029-divide-two-integers) |
+| [0832-flipping-an-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0048-rotate-image) |
+| [0832-flipping-an-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 ## Simulation
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0258-add-digits) |
+| [0832-flipping-an-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 ## Number Theory
 |  |
 | ------- |
