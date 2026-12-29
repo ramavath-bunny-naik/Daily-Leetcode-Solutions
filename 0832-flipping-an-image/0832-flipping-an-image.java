@@ -14,10 +14,9 @@ for(int i=0;i<n;i++){
             r--;
         }
      }
-     int t=0;
      for(int i=0;i<n;i++){
         for(int j=0;j<n;j++){
-            if(image[i][j]==t){
+            if(image[i][j]==0){
                 image[i][j]=1;
             }
             else{
