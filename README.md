@@ -45,6 +45,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0344-reverse-string) |
 ## Trie
 |  |
@@ -150,4 +151,16 @@
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0147-insertion-sort-list) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0022-generate-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
