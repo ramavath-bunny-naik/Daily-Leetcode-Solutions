@@ -21,6 +21,7 @@
 | [0832-flipping-an-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [2104-sum-of-subarray-ranges](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3731-find-missing-elements](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
@@ -149,6 +150,7 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Sorting
 |  |
 | ------- |
@@ -170,4 +172,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
