@@ -21,6 +21,7 @@
 | [0832-flipping-an-image](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [3731-find-missing-elements](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,6 +30,7 @@
 | [0041-first-missing-positive](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0202-happy-number) |
+| [3731-find-missing-elements](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -151,6 +153,7 @@
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/0147-insertion-sort-list) |
+| [3731-find-missing-elements](https://github.com/ramavath-bunny-naik/Daily-Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
